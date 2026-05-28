@@ -1,0 +1,127 @@
+{
+  "schema_version": "community-template-v1",
+  "project": {
+    "title": "[重庆大学]+[20233689]+Nexent CampusMind Agent Suite — 高校学习科研与校园事务综合智能体",
+    "short_name": "nexent-campusmind-agent",
+    "author": "Chongqing University 20233689",
+    "language": "zh-CN",
+    "description": "一个基于 Nexent 的高校综合智能体项目，覆盖学业规划、实验报告、科研论文、竞赛项目、就业成长和校园事务问答。"
+  },
+  "knowledge_bases": [
+    {
+      "name": "campusmind",
+      "summary": "高校学习科研与校园事务综合知识库，包含课程大纲、实验资料、论文模板、竞赛通知、简历模板、校园政策和个人计划等资料。"
+    }
+  ],
+  "recommended_tools": [
+    {
+      "name": "knowledge_base_search",
+      "purpose": "检索课程、实验、论文、竞赛、就业和校园事务资料。"
+    },
+    {
+      "name": "analyze_text_file",
+      "purpose": "解析 PDF、DOCX、PPTX、XLSX、CSV、MD、TXT 等文件。"
+    },
+    {
+      "name": "analyze_image",
+      "purpose": "解析实验截图、波形图、流程图、课程图片和证明材料图片。"
+    }
+  ],
+  "agents": [
+    {
+      "name": "CampusMind Coordinator",
+      "role": "主 Agent",
+      "prompt_file": "prompts/main_agent.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file",
+        "analyze_image"
+      ],
+      "collaborators": [
+        "Academic Planner",
+        "Lab Report Analyst",
+        "Research Assistant",
+        "Project Competition Coach",
+        "Career Growth Advisor",
+        "Campus Affairs Navigator",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Academic Planner",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/academic_planner.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file"
+      ]
+    },
+    {
+      "name": "Lab Report Analyst",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/lab_report_analyst.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file",
+        "analyze_image"
+      ]
+    },
+    {
+      "name": "Research Assistant",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/research_assistant.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file"
+      ]
+    },
+    {
+      "name": "Project Competition Coach",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/project_competition_coach.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file"
+      ]
+    },
+    {
+      "name": "Career Growth Advisor",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/career_growth_advisor.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file"
+      ]
+    },
+    {
+      "name": "Campus Affairs Navigator",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/campus_affairs_navigator.md",
+      "tools": [
+        "knowledge_base_search",
+        "analyze_text_file"
+      ]
+    },
+    {
+      "name": "Quality Reviewer",
+      "role": "协作 Agent",
+      "prompt_file": "prompts/quality_reviewer.md",
+      "tools": [
+        "knowledge_base_search"
+      ]
+    }
+  ],
+  "demo_questions": [
+    "请根据我上传的课程大纲和考试安排，为我生成接下来两周的复习计划。",
+    "请分析我上传的实验数据和波形截图，生成实验报告中的结果分析和误差分析。",
+    "请阅读我上传的论文 PDF，整理研究问题、方法框架、创新点和局限性。",
+    "请根据竞赛通知帮我拆解项目任务、时间线、队伍分工和提交材料清单。",
+    "请根据我的简历和岗位 JD，给出简历优化建议和面试准备问题。",
+    "请根据我上传的校园通知，整理奖学金申请流程、材料清单和截止时间。"
+  ],
+  "notes": [
+    "该 JSON 是社区展示模板，不保证可直接作为所有 Nexent 版本的官方导入文件。",
+    "如果导入失败，请按照 docs/nexent_setup_guide.md 手动创建 Agent 并复制 prompts/ 下的内容。",
+    "涉及学校政策、考试、成绩、奖学金和就业协议等事项时，应以学校官方通知为准。"
+  ]
+}

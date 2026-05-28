@@ -1,0 +1,6 @@
+date,course_or_task,type,deadline,priority,note
+2026-06-01,Signals and Systems review,course,,high,Review convolution and Fourier transform
+2026-06-02,Lab report draft,experiment,2026-06-05,high,Complete data processing and error analysis
+2026-06-03,Paper reading,research,,medium,Read one paper and write a reading card
+2026-06-04,Competition proposal,competition,2026-06-10,high,Finish problem definition and feature list
+2026-06-05,Resume revision,career,,medium,Rewrite project experience using STAR
