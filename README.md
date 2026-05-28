@@ -1,16 +1,10 @@
 # Nexent CampusMind Agent Suite
 
-项目标题：
-
-```text
-[重庆大学]+[20233689]+Nexent CampusMind Agent Suite — 高校学习科研与校园事务综合智能体
-```
-
 ## 项目简介
 
 Nexent CampusMind Agent Suite 是一个面向高校学生的综合型智能体项目。它不是只服务某一门课或某一个实验，而是把学生在大学阶段常见的学习、实验、科研、竞赛、就业和校园事务整合到同一个 Nexent 工作流中。
 
-项目适合提交到 Nexent GitHub Discussions 的 `Show and tell` 分类，用于展示如何利用 Nexent 的知识库、文件解析、图片解析、多 Agent 协作和工具调用能力搭建一个可复用的校园智能体系统。
+本项目展示如何利用 Nexent 的知识库、文件解析、图片解析、多 Agent 协作和工具调用能力，搭建一个可复用的校园智能体系统。
 
 ## 核心功能
 
@@ -94,7 +88,6 @@ nexent-campusmind-agent/
 │   ├── architecture.md
 │   ├── demo_script.md
 │   ├── github_discussion_submission.md
-│   ├── upload_to_github.md
 │   └── final_checklist.md
 ├── knowledge_base_samples/
 │   ├── campus_affairs_faq.md
@@ -104,8 +97,6 @@ nexent-campusmind-agent/
 │   ├── career_resume_template.md
 │   ├── sample_schedule.csv
 │   └── sample_lab_data.csv
-├── scripts/
-│   └── push_after_repo_created.ps1
 └── demo/
     └── test_questions.md
 ```
@@ -131,20 +122,6 @@ nexent-campusmind-agent/
 ## GitHub Discussion 投稿
 
 投稿文案见 [docs/github_discussion_submission.md](docs/github_discussion_submission.md)。
-
-GitHub 上传步骤见 [docs/upload_to_github.md](docs/upload_to_github.md)。
-
-建议分类：
-
-```text
-Show and tell
-```
-
-建议标题：
-
-```text
-[重庆大学]+[20233689]+Nexent CampusMind Agent Suite — 高校学习科研与校园事务综合智能体
-```
 
 ## 项目边界
 
