@@ -2,7 +2,30 @@
 
 本文档说明如何把本仓库中的项目配置到 Nexent 中。
 
-## 1. 创建知识库
+## 1. 导入主智能体
+
+进入 Nexent 的 `Agent Development / Agent 开发` 页面，点击 `Import Agent / 导入智能体`。
+
+选择本仓库中的文件：
+
+```text
+agents/campusmind_agent_suite.json
+```
+
+该文件来自 Nexent 导出的官方 JSON 结构，用于创建主智能体：
+
+```text
+校园智伴助手
+```
+
+导入后需要检查以下内容：
+
+- 大语言模型是否可用。如果当前环境没有同名模型，请重新选择可用模型。
+- 工具是否完整。至少需要文件读取、图片分析和知识库检索相关工具。
+- 知识库不会随 JSON 自动导入，需要按后续步骤单独创建和上传。
+- 协作智能体不会随当前 JSON 自动创建，如需完整多 Agent 版本，请按第 5 步手动创建。
+
+## 2. 创建知识库
 
 进入 Nexent 的 `Knowledge Base / 知识库` 页面，点击 `Create Knowledge Base / 创建知识库`。
 
@@ -18,7 +41,7 @@ campusmind
 高校学习科研与校园事务综合知识库，包含课程大纲、实验资料、论文模板、竞赛通知、简历模板、校园政策和个人计划等资料。主要用于支持学业规划、实验报告、科研阅读、竞赛项目、就业成长和校园事务问答。
 ```
 
-## 2. 上传知识库文件
+## 3. 上传知识库文件
 
 先上传本仓库的样例文件：
 
@@ -52,14 +75,20 @@ knowledge_base_samples/sample_lab_data.csv
 
 上传后等待文件状态变成 `Ready / 就绪`。
 
-## 3. 创建主 Agent
+## 4. 检查主 Agent
 
-进入 `Agent Development / Agent 开发` 页面，点击 `Create Agent / 创建 Agent`。
-
-主 Agent 名称：
+导入后主 Agent 名称应为：
 
 ```text
-CampusMind Coordinator
+校园智伴助手
+```
+
+如果导入失败，可以手动创建主 Agent，并使用以下信息：
+
+名称：
+
+```text
+校园智伴助手
 ```
 
 描述：
@@ -72,7 +101,7 @@ Prompt：
 
 复制 `prompts/main_agent.md` 的全部内容。
 
-## 4. 创建协作 Agent
+## 5. 创建协作 Agent
 
 继续在 Agent 开发页面创建以下协作 Agent。
 
@@ -88,7 +117,7 @@ Prompt：
 
 每个协作 Agent 的描述可以直接使用 Prompt 文件开头的第一段。
 
-## 5. 选择工具
+## 6. 选择工具
 
 在每个 Agent 的 `Select Tools / 选择工具` 中，推荐配置：
 
@@ -155,9 +184,9 @@ knowledge_base_search
 campusmind
 ```
 
-## 6. 绑定协作 Agent
+## 7. 绑定协作 Agent
 
-回到主 Agent `CampusMind Coordinator`，在 `Collaborative Agent / 协作 Agent` 中添加：
+回到主 Agent `校园智伴助手`，在 `Collaborative Agent / 协作 Agent` 中添加：
 
 ```text
 Academic Planner
@@ -169,7 +198,7 @@ Campus Affairs Navigator
 Quality Reviewer
 ```
 
-## 7. 测试
+## 8. 测试
 
 使用 `demo/test_questions.md` 中的问题进行测试。
 
@@ -187,7 +216,7 @@ Quality Reviewer
 - 会指出资料缺失
 - 输出结构清晰、可执行
 
-## 8. 截图建议
+## 9. 截图建议
 
 提交 GitHub Discussion 时建议准备 4 张截图：
 

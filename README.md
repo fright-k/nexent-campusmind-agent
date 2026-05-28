@@ -105,17 +105,12 @@ nexent-campusmind-agent/
 
 简要流程：
 
-1. 新建知识库：`campusmind`
-2. 上传 `knowledge_base_samples/` 中的样例文件，以及你自己的课程、实验、科研、校园通知资料。
-3. 在 Agent Development 中创建主 Agent：`CampusMind Coordinator`
-4. 将 `prompts/main_agent.md` 复制到主 Agent Prompt。
-5. 创建各个协作 Agent，并分别复制 `prompts/` 下对应文件。
-6. 给主 Agent 和需要的子 Agent 勾选工具：
-   - `knowledge_base_search`
-   - `analyze_text_file`
-   - `analyze_image`
-7. 把协作 Agent 加入主 Agent。
-8. 使用 `demo/test_questions.md` 中的问题进行测试。
+1. 在 Nexent 中导入 `agents/campusmind_agent_suite.json`，创建主智能体 `校园智伴助手`。
+2. 检查导入后的模型配置。如果当前环境没有对应模型，需要重新选择可用的大语言模型。
+3. 新建知识库 `campusmind`，上传 `knowledge_base_samples/` 中的样例文件，以及你自己的课程、实验、科研、校园通知资料。
+4. 检查主智能体的工具配置，至少启用文件读取、图片分析和知识库检索相关工具。
+5. 如果需要完整多 Agent 版本，再创建 `prompts/` 下对应的协作智能体，并绑定到主智能体。
+6. 使用 `demo/test_questions.md` 中的问题进行测试。
 
 详细步骤见 [docs/nexent_setup_guide.md](docs/nexent_setup_guide.md)。
 
