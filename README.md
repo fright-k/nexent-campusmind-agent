@@ -94,6 +94,7 @@ nexent-campusmind-agent/
 │   ├── architecture.md
 │   ├── demo_script.md
 │   ├── github_discussion_submission.md
+│   ├── upload_to_github.md
 │   └── final_checklist.md
 ├── knowledge_base_samples/
 │   ├── campus_affairs_faq.md
@@ -128,6 +129,8 @@ nexent-campusmind-agent/
 ## GitHub Discussion 投稿
 
 投稿文案见 [docs/github_discussion_submission.md](docs/github_discussion_submission.md)。
+
+GitHub 上传步骤见 [docs/upload_to_github.md](docs/upload_to_github.md)。
 
 建议分类：
 
