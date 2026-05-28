@@ -104,6 +104,8 @@ nexent-campusmind-agent/
 │   ├── career_resume_template.md
 │   ├── sample_schedule.csv
 │   └── sample_lab_data.csv
+├── scripts/
+│   └── push_after_repo_created.ps1
 └── demo/
     └── test_questions.md
 ```

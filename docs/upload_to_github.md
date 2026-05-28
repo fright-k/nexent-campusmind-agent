@@ -31,6 +31,13 @@ git branch -M main
 git push -u origin main
 ```
 
+也可以使用本仓库提供的脚本：
+
+```powershell
+cd C:\Users\14925\nexent-campusmind-agent
+.\scripts\push_after_repo_created.ps1 https://github.com/YOUR_NAME/nexent-campusmind-agent.git
+```
+
 ## 方式二：安装并登录 GitHub CLI 后自动创建
 
 如果你安装了 GitHub CLI，并已登录：
