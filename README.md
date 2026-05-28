@@ -1,71 +1,71 @@
 # Nexent CampusMind Agent Suite
 
-## 项目简介
+## Overview
 
-Nexent CampusMind Agent Suite 是一个面向高校学生的综合型智能体项目。它不是只服务某一门课或某一个实验，而是把学生在大学阶段常见的学习、实验、科研、竞赛、就业和校园事务整合到同一个 Nexent 工作流中。
+Nexent CampusMind Agent Suite is a comprehensive campus-oriented agent project for university students. Instead of focusing on a single course or lab, it brings together common student workflows including course learning, lab reports, research paper reading, competition projects, career preparation, and campus affairs.
 
-本项目展示如何利用 Nexent 的知识库、文件解析、图片解析、多 Agent 协作和工具调用能力，搭建一个可复用的校园智能体系统。
+This project demonstrates how to build a reusable campus agent system with Nexent by combining knowledge bases, file parsing, image analysis, multi-agent collaboration, and tool-based reasoning.
 
-## 核心功能
+## Core Features
 
-CampusMind 覆盖 6 个主要场景：
+CampusMind covers six main scenarios:
 
-1. 学业规划与课程学习
-   - 根据培养方案、课程大纲、课表和考试安排生成学习计划。
-   - 基于教材、PPT、笔记和错题整理复习提纲。
-   - 输出周计划、考前冲刺计划和知识点清单。
+1. Academic planning and course learning
+   - Generate study plans from curriculum plans, course syllabi, timetables, and exam schedules.
+   - Summarize review outlines from textbooks, slides, notes, and mistake records.
+   - Produce weekly plans, exam sprint plans, and knowledge-point checklists.
 
-2. 实验与报告辅助
-   - 读取实验指导书、报告模板和评分标准。
-   - 分析 CSV/XLSX 实验数据和波形、截图、图表。
-   - 生成数据处理步骤、结果分析、误差分析和报告草稿。
+2. Lab report assistance
+   - Read lab manuals, report templates, and grading rubrics.
+   - Analyze CSV/XLSX lab data, waveforms, screenshots, and charts.
+   - Generate data-processing steps, result analysis, error analysis, and report drafts.
 
-3. 科研论文与文献阅读
-   - 解析论文 PDF、笔记和研究方向说明。
-   - 生成论文摘要、方法对比、创新点分析和阅读卡片。
-   - 帮助整理综述提纲和研究问题列表。
+3. Research paper reading
+   - Parse paper PDFs, reading notes, and research-topic descriptions.
+   - Generate paper summaries, method comparisons, novelty analysis, and reading cards.
+   - Help organize literature review outlines and research questions.
 
-4. 竞赛与项目管理
-   - 根据竞赛通知、项目要求和队伍分工生成任务拆解。
-   - 输出时间线、里程碑、材料清单和答辩准备提纲。
-   - 帮助检查提交材料是否完整。
+4. Competition and project management
+   - Break down tasks from competition notices, project requirements, and team roles.
+   - Produce timelines, milestones, material checklists, and defense-preparation outlines.
+   - Check whether submission materials are complete.
 
-5. 就业与成长规划
-   - 基于简历、岗位 JD、证书和项目经历生成简历修改建议。
-   - 生成面试问题、STAR 回答草稿和能力差距分析。
-   - 提供学习路线和项目补强建议。
+5. Career and growth planning
+   - Improve resumes based on resumes, job descriptions, certificates, and project experience.
+   - Generate interview questions, STAR answer drafts, and skill-gap analysis.
+   - Provide learning paths and project improvement suggestions.
 
-6. 校园事务问答
-   - 基于校历、办事指南、奖学金通知、社团通知等资料回答问题。
-   - 帮助整理申请材料、流程节点和注意事项。
-   - 对无法确定的事项提示用户核对官方来源。
+6. Campus affairs Q&A
+   - Answer questions based on school calendars, service guides, scholarship notices, and student-organization notices.
+   - Organize application materials, process steps, and important reminders.
+   - Remind users to verify uncertain items with official sources.
 
-## Agent 架构
+## Agent Architecture
 
-主 Agent：
+Main agent:
 
 - `CampusMind Coordinator`
 
-协作 Agent：
+Collaborative agents:
 
-- `Academic Planner`：学习计划、课程复习、考试安排。
-- `Lab Report Analyst`：实验数据、图像、报告生成。
-- `Research Assistant`：论文阅读、文献综述、研究问题梳理。
-- `Project Competition Coach`：竞赛项目拆解、材料准备、答辩辅助。
-- `Career Growth Advisor`：简历、面试、能力成长。
-- `Campus Affairs Navigator`：校园政策、办事流程、通知问答。
-- `Quality Reviewer`：最终答案审查、资料溯源、缺失项提醒。
+- `Academic Planner`: study plans, course review, and exam preparation.
+- `Lab Report Analyst`: lab data, image analysis, and report generation.
+- `Research Assistant`: paper reading, literature review, and research-question organization.
+- `Project Competition Coach`: competition project breakdown, material preparation, and defense support.
+- `Career Growth Advisor`: resume improvement, interview preparation, and growth planning.
+- `Campus Affairs Navigator`: campus policies, service workflows, and notice-based Q&A.
+- `Quality Reviewer`: final answer review, source tracing, and missing-item checks.
 
-## 使用的 Nexent 能力
+## Nexent Capabilities Used
 
-- Knowledge Base Search：检索上传的课程、实验、科研、校园资料。
-- File Parsing：解析 PDF、DOCX、PPTX、XLSX、CSV、MD 等文件。
-- Image Analysis：分析实验截图、波形图、课程图片和流程图。
-- Multi-agent Collaboration：让不同子 Agent 负责不同场景。
-- Tool-based Reasoning：通过工具处理数据和文件。
-- Traceable Answer Generation：尽量给出知识库来源和依据。
+- Knowledge Base Search: retrieve uploaded course, lab, research, and campus materials.
+- File Parsing: parse PDF, DOCX, PPTX, XLSX, CSV, MD, and other files.
+- Image Analysis: analyze lab screenshots, waveforms, course images, and flowcharts.
+- Multi-agent Collaboration: assign different scenarios to specialized sub-agents.
+- Tool-based Reasoning: process data and documents through tools.
+- Traceable Answer Generation: provide source-grounded answers whenever possible.
 
-## 仓库结构
+## Repository Structure
 
 ```text
 nexent-campusmind-agent/
@@ -87,7 +87,6 @@ nexent-campusmind-agent/
 │   ├── nexent_setup_guide.md
 │   ├── architecture.md
 │   ├── demo_script.md
-│   ├── github_discussion_submission.md
 │   └── final_checklist.md
 ├── knowledge_base_samples/
 │   ├── campus_affairs_faq.md
@@ -101,23 +100,19 @@ nexent-campusmind-agent/
     └── test_questions.md
 ```
 
-## 在 Nexent 中复现
+## Reproduce in Nexent
 
-简要流程：
+Basic workflow:
 
-1. 在 Nexent 中导入 `agents/campusmind_agent_suite.json`，创建主智能体 `校园智伴助手`。
-2. 检查导入后的模型配置。如果当前环境没有对应模型，需要重新选择可用的大语言模型。
-3. 新建知识库 `campusmind`，上传 `knowledge_base_samples/` 中的样例文件，以及你自己的课程、实验、科研、校园通知资料。
-4. 检查主智能体的工具配置，至少启用文件读取、图片分析和知识库检索相关工具。
-5. 如果需要完整多 Agent 版本，再创建 `prompts/` 下对应的协作智能体，并绑定到主智能体。
-6. 使用 `demo/test_questions.md` 中的问题进行测试。
+1. Import `agents/campusmind_agent_suite.json` in Nexent to create the main agent `校园智伴助手`.
+2. Check the imported model configuration. If the target environment does not have the same model, select an available large language model.
+3. Create a knowledge base named `campusmind`, then upload the sample files in `knowledge_base_samples/` and your own course, lab, research, and campus-notice materials.
+4. Check the main agent's tool configuration. At minimum, enable tools for file reading, image analysis, and knowledge-base search.
+5. For the full multi-agent version, create the collaborative agents from the prompt files in `prompts/` and bind them to the main agent.
+6. Test the setup with the questions in `demo/test_questions.md`.
 
-详细步骤见 [docs/nexent_setup_guide.md](docs/nexent_setup_guide.md)。
+Detailed setup steps are available in [docs/nexent_setup_guide.md](docs/nexent_setup_guide.md).
 
-## GitHub Discussion 投稿
+## Project Boundary
 
-投稿文案见 [docs/github_discussion_submission.md](docs/github_discussion_submission.md)。
-
-## 项目边界
-
-CampusMind 是学习与事务辅助工具，不替代学生独立完成作业、实验和论文。涉及考试、成绩、奖学金、培养方案、就业政策等重要事项时，应以学校官方平台和教师要求为最终依据。
+CampusMind is a learning and campus-affairs assistant. It does not replace students' independent completion of assignments, lab work, or papers. For important matters such as exams, grades, scholarships, curriculum plans, and career policies, official university platforms and teacher requirements should be treated as the final authority.
